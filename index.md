@@ -17,5 +17,5 @@ Gauta AI ("aplikasi") membantu siswa memahami soal pelajaran. Kami tidak mengope
 
 **Anak-anak**: aplikasi ditujukan untuk pelajar; kami tidak meminta nama, email, atau akun.
 
-**Kontak**: https://github.com/KANZAPRO71/gauta-ai-privacy/issues. Perubahan kebijakan akan diumumkan di halaman ini.
+**Kontak**: rhemaaisupport@gmail.com. Perubahan kebijakan akan diumumkan di halaman ini.
 
